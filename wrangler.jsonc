@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "takesk",
+  "compatibility_date": "2025-08-03",
+  "main": "./src/server/index.tsx",
+  "dev": {
+    "port": 8787
+  },
+  "vars": {
+    "CORS_ORIGIN": "https://takesk.mt29.workers.dev"
+  },
+  "assets": {
+    "directory": "./dist/",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  }
+}
